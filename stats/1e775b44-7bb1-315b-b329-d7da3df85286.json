@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2760,
+      "minecraft:walk_one_cm": 35554,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 3520,
+      "minecraft:damage_taken": 370,
+      "minecraft:play_time": 8379,
+      "minecraft:jump": 308,
+      "minecraft:time_since_death": 2734,
+      "minecraft:sprint_one_cm": 33831,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 16705,
+      "minecraft:total_world_time": 8379,
+      "minecraft:fly_one_cm": 47015,
+      "minecraft:walk_on_water_one_cm": 57,
+      "minecraft:sneak_time": 85,
+      "minecraft:deaths": 1,
+      "minecraft:interact_with_stonecutter": 1
+    },
+    "minecraft:used": {
+      "minecraft:leaf_litter": 5,
+      "minecraft:pink_petals": 3
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 6,
+      "minecraft:kelp_plant": 2,
+      "minecraft:leaf_litter": 3,
+      "minecraft:pink_petals": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 5,
+      "minecraft:pink_petals": 3
+    }
+  },
+  "DataVersion": 4671
+}
